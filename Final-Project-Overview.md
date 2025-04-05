@@ -70,7 +70,7 @@ https://github.com/matt-hartnett/whiteboard-wiper/wiki/Project-Schedule
 
 ## Sprint Issue
 The issue for Sprint 1 is already created and assigned here:
-https://github.com/matt-hartnett/whiteboard-wiper/issues/1
+https://github.com/HartnettMatt/AdvancedEmbeddedSoftware/issues/1
 
 ---
 
