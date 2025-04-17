@@ -24,7 +24,8 @@ I'll be using Buildroot to generate a custom embedded Linux image for the Raspbe
 ---
 
 ## Open Source Projects
-- [pigpio library](https://abyz.me.uk/rpi/pigpio/) – for motor and GPIO control
+- [libgpiod library](https://libgpiod.readthedocs.io/en/latest/) – for motor and GPIO control
+- [libdriver HC-SR04 library](https://github.com/libdriver/hcsr04) - for distance sensor module
 - [Buildroot](https://buildroot.org/) – to generate the embedded Linux image
 
 ---
