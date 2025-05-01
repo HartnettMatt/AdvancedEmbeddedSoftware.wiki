@@ -8,7 +8,7 @@ The robot will use a Raspberry Pi Zero W running a custom Buildroot Linux image.
 ---
 
 ## Target Build System
-I'll be using Buildroot to generate a custom embedded Linux image for the Raspberry Pi Zero W.
+I'll be using Buildroot to generate a custom embedded Linux image for the Raspberry Pi 3 Model B.
 
 ---
 
