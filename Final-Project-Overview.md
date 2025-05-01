@@ -64,8 +64,7 @@ Matt Hartnett is handling all parts of the project.
 ---
 
 ## Schedule
-Project schedule is tracked here:
-https://github.com/matt-hartnett/whiteboard-wiper/wiki/Project-Schedule
+Project schedule is tracked [here](https://github.com/matt-hartnett/whiteboard-wiper/wiki/Project-Schedule).
 
 ---
 
@@ -75,8 +74,7 @@ There were 3 total sprints, each with their own individual issue. There were add
 ---
 
 ## README
-A simplified project summary and link to this full proposal can be found in the project README:
-https://github.com/HartnettMatt/AdvancedEmbeddedSoftware/tree/main/final-project/README.md
+A simplified project summary and link to this full proposal can be found in the project [README](https://github.com/HartnettMatt/AdvancedEmbeddedSoftware/tree/main/final-project/README.md).
 
 ---
 
