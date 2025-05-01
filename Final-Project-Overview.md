@@ -70,8 +70,7 @@ https://github.com/matt-hartnett/whiteboard-wiper/wiki/Project-Schedule
 ---
 
 ## Sprint Issue
-The issue for Sprint 1 is already created and assigned here:
-https://github.com/HartnettMatt/AdvancedEmbeddedSoftware/issues/1
+There were 3 total sprints, each with their own individual issue. There were additional issues created for non-software aspects of the project, all of which can be found [here](https://github.com/HartnettMatt/AdvancedEmbeddedSoftware/issues?q=is%3Aissue%20state%3Aclosed)
 
 ---
 
