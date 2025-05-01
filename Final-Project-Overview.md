@@ -108,3 +108,6 @@ No blockers yet.
 - Can move forward/backward and stop at whiteboard edges
 - Successfully wipes a section of the board without falling
 - Code is committed and build system is reproducible
+
+## Demo Video
+The page describing and linking the demo video can be found [here](https://github.com/HartnettMatt/AdvancedEmbeddedSoftware/wiki/Final-Project-Demo-Video).
